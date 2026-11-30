@@ -1,4 +1,8 @@
 [
+{"date":"2026-12-01","id":"0510d13bcd9f860e","name":"제파엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"계속사업자"}]},
+{"date":"2026-12-01","id":"fa0d609925db9663","name":"(주)스타위브 엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"계속사업자"}]},
+{"date":"2026-12-01","id":"3bf8100096d69b22","name":"(주)더비스카이","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
+{"date":"2026-12-01","id":"78597563816961af","name":"주식회사 비디엔터","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-11-30","id":"3210000:CDFF3241092026000075","name":"주식회사 아뜰리에하우스","addr":"서울특별시 서초구 강남대로*길 **-**, *층 C*호 (양재동)","type":"new","status":"영업/정상","licensed":"2026-06-05"},
 {"date":"2026-11-30","id":"3020000:CDFF3241092026000021","name":"주식회사 아뜰리에하우스","addr":"서울특별시 용산구 회나무로**가길 **-* (이태원동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"제외/삭제/전출"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"전출"}]},
 {"date":"2026-11-30","id":"3820000:CDFF3241092025000002","name":"(주)빅베어이엔티","addr":"경기도 의정부시 금신로***번길 *-*, 지하*층 ***호 (금오동, 금오다세대)","type":"changed","changes":[{"field":"ROAD_NM_ADDR","label":"도로명주소","before":"경기도 의정부시 장곡로 ***, 월드프라자 ***호 (신곡동)","after":"경기도 의정부시 금신로***번길 *-*, 지하*층 ***호 (금오동, 금오다세대)"},{"field":"LOTNO_ADDR","label":"지번주소","before":"경기도 의정부시 신곡동 ***-* 월드프라자","after":"경기도 의정부시 금오동 ***-* 금오다세대"}]},
