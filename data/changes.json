@@ -1,4 +1,5 @@
 [
+{"date":"2026-12-02","id":"fa0d609925db9663","name":"(주)스타위브 엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"휴업자"}]},
 {"date":"2026-12-01","id":"0510d13bcd9f860e","name":"제파엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"계속사업자"}]},
 {"date":"2026-12-01","id":"fa0d609925db9663","name":"(주)스타위브 엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"계속사업자"}]},
 {"date":"2026-12-01","id":"3bf8100096d69b22","name":"(주)더비스카이","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
