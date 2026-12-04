@@ -1,4 +1,8 @@
 [
+{"date":"2026-12-05","id":"3220000:CDFF3241092026000251","name":"주식회사 팩토리움","addr":"서울특별시 강남구 도산대로 ***, ***호 (청담동)","type":"new","status":"영업/정상","licensed":"2025-12-12"},
+{"date":"2026-12-05","id":"3780000:CDFF3241092026000019","name":"주식회사 하우뮤직프로덕션","addr":"경기도 성남시 분당구 돌마로***번길 **, 한라쇼핑 *층 ***-**호 (서현동)","type":"new","status":"영업/정상","licensed":"2025-05-01"},
+{"date":"2026-12-05","id":"3220000:CDFF3241092025000016","name":"주식회사 뉴다운씨앤씨","addr":"서울특별시 강남구 언주로**길 **, 지하*층 *호 (역삼동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
+{"date":"2026-12-05","id":"3220000:CDFF3241092024000112","name":"㈜디데이앤쇼","addr":"서울특별시 강남구 봉은사로**길 **, 우리빌딩 *층 *-**호 (삼성동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
 {"date":"2026-12-04","id":"30bdc423f089a1ce","name":"유니크이엔엠(uniq E&M)","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-12-04","id":"0f1d75d37a2e14c9","name":"네오엔터디엑스(주)","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-12-03","id":"6310000:M04022026000003","name":"조이이앤엠(JOY E&M)","addr":"울산광역시 남구 왕생로**번길 **-*, *,*층 (달동)","type":"changed","changes":[{"field":"ROAD_NM_ADDR","label":"도로명주소","before":"울산광역시 중구 곽남길 **-*, *층 (남외동,세븐스튜디오)","after":"울산광역시 남구 왕생로**번길 **-*, *,*층 (달동)"},{"field":"LOTNO_ADDR","label":"지번주소","before":"울산광역시 중구 남외동 ***번지 *호","after":"울산광역시 남구 달동 ****번지 *호"}]},
