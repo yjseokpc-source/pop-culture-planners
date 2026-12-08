@@ -1,4 +1,5 @@
 [
+{"date":"2026-12-09","id":"fb8b048030065807","name":"(주)알앤디웍스","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-12-08","id":"2baf6a35dcf3a515","name":"(주)호인엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"폐업자"}]},
 {"date":"2026-12-07","id":"3210000:CDFF3241092024000018","name":"소울케이브 크리에이티브","addr":"서울특별시 서초구 사평대로**길 ***, 지하*층 (반포동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
 {"date":"2026-12-06","id":"3780000:CDFF3241092025000009","name":"헬로엠씨(helloMC)","addr":"경기도 성남시 분당구 정자로 *, 분당 정자동 푸르지오시티 *층 ***-**호 (정자동)","type":"changed","changes":[{"field":"ROAD_NM_ADDR","label":"도로명주소","before":"경기도 성남시 분당구 정자일로 ***, 인텔리지Ⅱ 씨동 ****호 (정자동)","after":"경기도 성남시 분당구 정자로 *, 분당 정자동 푸르지오시티 *층 ***-**호 (정자동)"},{"field":"LOTNO_ADDR","label":"지번주소","before":"경기도 성남시 분당구 정자동 ** 인텔리지Ⅱ","after":"경기도 성남시 분당구 정자동 ***-* 분당 정자동 푸르지오시티"}]},
