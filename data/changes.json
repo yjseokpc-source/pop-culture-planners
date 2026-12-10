@@ -1,4 +1,6 @@
 [
+{"date":"2026-12-11","id":"cbb35848110449be","name":"(주)키스톤엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
+{"date":"2026-12-11","id":"e76a806505a39a26","name":"엑스 에이전시(Xagency)","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"휴업자","after":"폐업자"}]},
 {"date":"2026-12-10","id":"3940000:CDFF3241092026000074","name":"주식회사 라운드미디어","addr":"경기도 고양시 덕양구 꽃마을로 **, ****호 (향동동)","type":"new","status":"영업/정상","licensed":"2025-11-05"},
 {"date":"2026-12-10","id":"3130000:CDFF3241092025000087","name":"주식회사 라운드미디어","addr":"서울특별시 마포구 성암로 ***, DMC첨단산업센터 ***호 (상암동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"제외/삭제/전출"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"전출"}]},
 {"date":"2026-12-10","id":"3210000:CDFF3241092026000076","name":"르니드","addr":"서울특별시 서초구 서초대로**길 **, 에이스빌딩 ***호 (서초동)","type":"new","status":"영업/정상","licensed":"2025-08-01"},
