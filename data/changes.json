@@ -1,4 +1,6 @@
 [
+{"date":"2026-12-15","id":"8615734fe0b8afa8","name":"시제스","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
+{"date":"2026-12-15","id":"8a7e08dbcf907e4b","name":"보이스그랩","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-12-13","id":"4020000:CDFF3241092022000002","name":"기간트 프로덕션","addr":"경기도 군포시 용호*로 **, ***동 ****호 (당동, 주공*단지아파트)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"제외/삭제/전출"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"전출"}]},
 {"date":"2026-12-13","id":"3020000:CDFF3241092026000035","name":"기간트 프로덕션","addr":"서울특별시 용산구 신흥로**가길 **, ***호 (용산동*가)","type":"new","status":"영업/정상","licensed":"2022-09-14"},
 {"date":"2026-12-13","id":"4090000:CDFF3241092026000020","name":"주식회사 별이든","addr":"경기도 김포시 청송로 **, ***동 ****호 (장기동, 청송마을현대아파트)","type":"new","status":"영업/정상","licensed":"2022-02-25"},
