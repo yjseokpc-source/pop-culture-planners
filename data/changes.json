@@ -1,4 +1,8 @@
 [
+{"date":"2026-12-24","id":"3220000:CDFF3241092026000004","name":"온결엔터테인먼트","addr":"서울특별시 강남구 선릉로***길 **, *층 비**호 (삼성동)","type":"changed","changes":[{"field":"ROAD_NM_ADDR","label":"도로명주소","before":"서울특별시 강남구 영동대로 ***, *층 P***호 (삼성동, 삼성동 미켈란 ***)","after":"서울특별시 강남구 선릉로***길 **, *층 비**호 (삼성동)"},{"field":"LOTNO_ADDR","label":"지번주소","before":"서울특별시 강남구 삼성동 *** 삼성동 미켈란 ***","after":"서울특별시 강남구 삼성동 **-*"}]},
+{"date":"2026-12-24","id":"3220000:CDFF3241092015000603","name":"(주)아티산뮤직","addr":"서울특별시 강남구 강남대로***길 **, 다복빌딩 *층 G**호 (신사동)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
+{"date":"2026-12-24","id":"bc81bdb02b638adf","name":"루다온","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"휴업자"}]},
+{"date":"2026-12-24","id":"9e7061a3780cd321","name":"(주)에드우드 엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
 {"date":"2026-12-23","id":"1f398dc5a6b8f926","name":"주식회사 엠씨씨월드","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"휴업자"}]},
 {"date":"2026-12-23","id":"30bdc423f089a1ce","name":"유니크이엔엠(uniq E&M)","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"폐업자","after":"계속사업자"}]},
 {"date":"2026-12-22","id":"899894006754065e","name":"(주)에이지엔터테인먼트","source":"nts","type":"changed","changes":[{"field":"status","label":"사업자 상태","before":"계속사업자","after":"폐업자"}]},
