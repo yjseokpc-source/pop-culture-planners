@@ -1,4 +1,8 @@
 [
+{"date":"2026-12-27","id":"4170000:CDFF3241092026000002","name":"주식회사 재유컴퍼니","addr":"경기도 양평군 양평읍 덕평벌말길 **","type":"new","status":"영업/정상","licensed":"2026-02-09"},
+{"date":"2026-12-27","id":"4090000:CDFF3241092026000003","name":"주식회사 재유컴퍼니","addr":"경기도 김포시 김포한강*로 ***, ****동 ***호 (운양동, 한신더휴 테라스 **)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"제외/삭제/전출"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"전출"}]},
+{"date":"2026-12-27","id":"4160000:CDFF3241092025000001","name":"소파미디어(SOFA MEDIA)","addr":"경기도 가평군 설악면 다락재로***번길 ***","type":"changed","changes":[{"field":"BPLC_NM","label":"사업장명","before":"엠케이 에이전시(MK agency)","after":"소파미디어(SOFA MEDIA)"}]},
+{"date":"2026-12-27","id":"5530000:CDFF3241092023000004","name":"주식회사 커넥스윌","addr":"경기도 화성시 동탄구 동탄중심상가*길 *, ***나-**호 (반송동)","type":"changed","changes":[{"field":"BPLC_NM","label":"사업장명","before":"주식회사 퍼플슈가","after":"주식회사 커넥스윌"}]},
 {"date":"2026-12-26","id":"3030000:CDFF3241092022000003","name":"주식회사 연두컴퍼니","addr":"서울특별시 성동구 왕십리로*길 **, *층 (성수동*가)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
 {"date":"2026-12-26","id":"4010000:CDFF3241092026000005","name":"크레이프사운드","addr":"경기도 시흥시 은계중앙로***번길 **, ***호 (대야동)","type":"new","status":"영업/정상","licensed":"2021-06-10"},
 {"date":"2026-12-26","id":"5530000:CDFF3241092021000001","name":"아트키키 프로덕션","addr":"경기도 화성시 동탄구 동탄순환대로**길 **, ***동 ***호 (영천동, 동탄 행복마을 푸르지오)","type":"changed","changes":[{"field":"SALS_STTS_NM","label":"영업상태","before":"영업/정상","after":"폐업"},{"field":"DTL_SALS_STTS_NM","label":"상세영업상태","before":"영업중","after":"폐업"}]},
